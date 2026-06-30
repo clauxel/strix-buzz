@@ -117,6 +117,11 @@ async function pollEvaluate(cdp, sessionId, expression, predicate, attempts = 18
   return value
 }
 
+async function waitForTruthy(cdp, sessionId, expression, label, attempts = 30, intervalMs = 500) {
+  const ready = await pollEvaluate(cdp, sessionId, expression, Boolean, attempts, intervalMs)
+  if (!ready) throw new Error(`${label} was not ready`)
+}
+
 const { proc, cdp } = await launchChrome()
 const report = {
   collectedAt: new Date().toISOString(),
@@ -160,7 +165,13 @@ try {
 
   const pricing = await withPage(cdp, { width: 1440, height: 1100, mobile: false }, '/pricing/')
   await screenshot(cdp, pricing.sessionId, 'pricing-desktop.png')
-  await evaluate(cdp, pricing.sessionId, `document.querySelector('[data-billing="monthly"]').click(); true`)
+  await waitForTruthy(cdp, pricing.sessionId, `Boolean(document.querySelector('[data-billing="monthly"]'))`, 'monthly billing control')
+  await evaluate(cdp, pricing.sessionId, `(() => {
+    const control = document.querySelector('[data-billing="monthly"]')
+    if (!control) throw new Error('monthly billing control missing')
+    control.click()
+    return true
+  })()`)
   await delay(300)
   const monthlyState = await evaluate(cdp, pricing.sessionId, `(() => ({
     active: document.querySelector('[data-billing="monthly"]')?.getAttribute('aria-pressed'),
@@ -168,9 +179,21 @@ try {
     proDue: document.querySelector('[data-plan-card="pro"] [data-due]')?.textContent,
     proButton: document.querySelector('[data-plan-card="pro"] [data-plan-action]')?.textContent,
   }))()`)
-  await evaluate(cdp, pricing.sessionId, `document.querySelector('[data-billing="annual"]').click(); true`)
+  await waitForTruthy(cdp, pricing.sessionId, `Boolean(document.querySelector('[data-billing="annual"]'))`, 'annual billing control')
+  await evaluate(cdp, pricing.sessionId, `(() => {
+    const control = document.querySelector('[data-billing="annual"]')
+    if (!control) throw new Error('annual billing control missing')
+    control.click()
+    return true
+  })()`)
   await delay(300)
-  await evaluate(cdp, pricing.sessionId, `document.querySelector('[data-plan-card="pro"] [data-plan-action]').click(); true`)
+  await waitForTruthy(cdp, pricing.sessionId, `Boolean(document.querySelector('[data-plan-card="pro"] [data-plan-action]'))`, 'pro plan checkout action')
+  await evaluate(cdp, pricing.sessionId, `(() => {
+    const action = document.querySelector('[data-plan-card="pro"] [data-plan-action]')
+    if (!action) throw new Error('pro plan checkout action missing')
+    action.click()
+    return true
+  })()`)
   await delay(liveCheckoutMode ? 900 : 700)
   const checkoutExpression = `(() => ({
     currentUrl: location.href,
@@ -187,7 +210,13 @@ try {
   report.checks.push({ name: 'pricing_interaction', monthlyState, checkoutState })
 
   const planner = await withPage(cdp, { width: 1280, height: 1000, mobile: false }, '/scanner-planner/')
-  await evaluate(cdp, planner.sessionId, `document.querySelector('[data-planner-form]').requestSubmit(); true`)
+  await waitForTruthy(cdp, planner.sessionId, `Boolean(document.querySelector('[data-planner-form]'))`, 'planner form')
+  await evaluate(cdp, planner.sessionId, `(() => {
+    const form = document.querySelector('[data-planner-form]')
+    if (!form) throw new Error('planner form missing')
+    form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }))
+    return true
+  })()`)
   await delay(700)
   report.checks.push({
     name: 'planner_gate',
