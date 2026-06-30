@@ -7,6 +7,7 @@ const origin = 'https://strix.buzz'
 const supportEmail = 'support@aigeamy.com'
 const generatedAt = '2026-07-01T01:00:00+08:00'
 const indexNowKey = '590a3ab02487cffe4cfd55b0df769f65'
+const bingVerification = '94D388E2CA0B71EC5A04D17A6A46E444'
 
 const repoFacts = {
   upstreamRepo: 'https://github.com/usestrix/strix',
@@ -799,6 +800,7 @@ async function writeStaticFiles() {
   await writeFile(new URL('sitemap.xml', root), sitemap(), 'utf8')
   await writeFile(new URL('robots.txt', root), robots(), 'utf8')
   await writeFile(new URL('llms.txt', root), llms(), 'utf8')
+  await writeFile(new URL('BingSiteAuth.xml', root), `<?xml version="1.0"?><users><user>${bingVerification}</user></users>\n`, 'utf8')
   await writeFile(new URL('favicon.svg', root), favicon(), 'utf8')
   await writeFile(new URL('site.webmanifest', root), JSON.stringify({
     name: 'Strix Buzz',

@@ -9,6 +9,8 @@
     "test": "npm run build",
     "serve": "node scripts/local-server.mjs",
     "browser:smoke": "node scripts/browser-smoke.mjs",
+    "production:verify": "node scripts/production-verify.mjs",
+    "search:submit": "node scripts/search-submit.mjs",
     "polar:create": "node scripts/create-polar-products.mjs",
     "secrets:configure": "node scripts/configure-worker-secrets.mjs",
     "cloudflare:configure": "node scripts/configure-cloudflare-launch.mjs",

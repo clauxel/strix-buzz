@@ -32,6 +32,7 @@ const required = [
   'robots.txt',
   'llms.txt',
   '590a3ab02487cffe4cfd55b0df769f65.txt',
+  'BingSiteAuth.xml',
   'favicon.svg',
   'site.webmanifest',
   'assets/strix-cli-screenshot.jpg',
@@ -131,6 +132,10 @@ const sitemap = await readFile(new URL('sitemap.xml', root), 'utf8')
 const urlCount = (sitemap.match(/<url>/g) || []).length
 if (urlCount < 16) throw new Error('Sitemap has too few URLs: ' + urlCount)
 if (!sitemap.includes(origin + '/pricing/')) throw new Error('Sitemap missing pricing')
+const bingAuth = await readFile(new URL('BingSiteAuth.xml', root), 'utf8')
+if (!bingAuth.includes('94D388E2CA0B71EC5A04D17A6A46E444')) {
+  throw new Error('BingSiteAuth.xml missing expected Bing Webmaster verification code')
+}
 
 function contentType(file) {
   if (file.endsWith('.html')) return 'text/html; charset=utf-8'

@@ -1,0 +1,88 @@
+{
+  "generatedAt": "2026-06-30T23:42:58.837Z",
+  "domain": "strix.buzz",
+  "siteUrl": "https://strix.buzz/",
+  "sitemapUrl": "https://strix.buzz/sitemap.xml",
+  "sitemap": {
+    "status": "live",
+    "urlCount": 16,
+    "submittedUrls": [
+      "https://strix.buzz/",
+      "https://strix.buzz/scanner-planner/",
+      "https://strix.buzz/ci-cd-security-scan/",
+      "https://strix.buzz/github-actions/",
+      "https://strix.buzz/pentest-report/",
+      "https://strix.buzz/autofix-workflow/",
+      "https://strix.buzz/bug-bounty-automation/",
+      "https://strix.buzz/ai-pentesting-tools/",
+      "https://strix.buzz/strix-alternative/",
+      "https://strix.buzz/docs/",
+      "https://strix.buzz/pricing/",
+      "https://strix.buzz/source-notes/",
+      "https://strix.buzz/faq/",
+      "https://strix.buzz/privacy/",
+      "https://strix.buzz/terms/",
+      "https://strix.buzz/changelog/"
+    ]
+  },
+  "gsc": {
+    "property": "sc-domain:strix.buzz",
+    "urlPrefixProperty": "https://strix.buzz/",
+    "sitemapUrl": "https://strix.buzz/sitemap.xml",
+    "verification": null,
+    "domainSitemapStatus": "ok:204",
+    "urlPrefixSitemapStatus": "ok:204",
+    "matchingPropertiesAfter": [
+      {
+        "siteUrl": "sc-domain:strix.buzz",
+        "permissionLevel": "siteOwner"
+      },
+      {
+        "siteUrl": "https://strix.buzz/",
+        "permissionLevel": "siteOwner"
+      }
+    ],
+    "status": "submitted"
+  },
+  "bing": {
+    "status": "submitted",
+    "siteUrl": "https://strix.buzz/",
+    "sitemapUrl": "https://strix.buzz/sitemap.xml",
+    "bingAuthFile": "https://strix.buzz/BingSiteAuth.xml",
+    "matchingSiteBefore": {
+      "url": "https://strix.buzz/",
+      "isVerified": true
+    },
+    "addSite": {
+      "status": "submitted",
+      "httpStatus": 200,
+      "error": ""
+    },
+    "verifySite": {
+      "status": "submitted",
+      "httpStatus": 200,
+      "error": ""
+    },
+    "submitFeed": {
+      "status": "submitted",
+      "httpStatus": 200,
+      "error": ""
+    },
+    "submitUrlBatch": {
+      "status": "submitted",
+      "httpStatus": 200,
+      "error": ""
+    },
+    "matchingSiteAfter": {
+      "url": "https://strix.buzz/",
+      "isVerified": true
+    }
+  },
+  "indexNow": {
+    "status": "submitted",
+    "httpStatus": 200,
+    "keyLocation": "https://strix.buzz/590a3ab02487cffe4cfd55b0df769f65.txt",
+    "urlCount": 16,
+    "error": ""
+  }
+}

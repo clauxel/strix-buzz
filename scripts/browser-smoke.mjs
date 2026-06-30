@@ -3,6 +3,7 @@ import { spawn } from 'node:child_process'
 
 const chromePath = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 const baseUrl = process.env.BASE_URL || 'http://127.0.0.1:8798'
+const liveCheckoutMode = /^https:\/\/(www\.)?strix\.buzz/i.test(baseUrl)
 const outDir = new URL('../reports/browser-smoke/', import.meta.url)
 await mkdir(outDir, { recursive: true })
 
@@ -106,6 +107,16 @@ async function screenshot(cdp, sessionId, file) {
   await writeFile(new URL(file, outDir), Buffer.from(shot.data, 'base64'))
 }
 
+async function pollEvaluate(cdp, sessionId, expression, predicate, attempts = 18, intervalMs = 500) {
+  let value
+  for (let i = 0; i < attempts; i += 1) {
+    value = await evaluate(cdp, sessionId, expression)
+    if (predicate(value)) return value
+    await delay(intervalMs)
+  }
+  return value
+}
+
 const { proc, cdp } = await launchChrome()
 const report = {
   collectedAt: new Date().toISOString(),
@@ -160,13 +171,19 @@ try {
   await evaluate(cdp, pricing.sessionId, `document.querySelector('[data-billing="annual"]').click(); true`)
   await delay(300)
   await evaluate(cdp, pricing.sessionId, `document.querySelector('[data-plan-card="pro"] [data-plan-action]').click(); true`)
-  await delay(700)
-  const checkoutState = await evaluate(cdp, pricing.sessionId, `(() => ({
+  await delay(liveCheckoutMode ? 900 : 700)
+  const checkoutExpression = `(() => ({
+    currentUrl: location.href,
+    hostname: location.hostname,
+    checkoutStarted: location.hostname === 'polar.sh' || location.hostname === 'buy.polar.sh' || location.hostname.endsWith('.polar.sh') || location.hostname.endsWith('.polar.io'),
     annualActive: document.querySelector('[data-billing="annual"]')?.getAttribute('aria-pressed'),
     proPrice: document.querySelector('[data-plan-card="pro"] [data-price]')?.textContent,
     modalVisible: !document.getElementById('checkout-modal')?.hidden,
     modalText: document.querySelector('[data-modal-status]')?.textContent,
-  }))()`)
+  }))()`
+  const checkoutState = liveCheckoutMode
+    ? await pollEvaluate(cdp, pricing.sessionId, checkoutExpression, (state) => Boolean(state?.checkoutStarted), 20, 500)
+    : await evaluate(cdp, pricing.sessionId, checkoutExpression)
   report.checks.push({ name: 'pricing_interaction', monthlyState, checkoutState })
 
   const planner = await withPage(cdp, { width: 1280, height: 1000, mobile: false }, '/scanner-planner/')
@@ -194,7 +211,13 @@ const pricingCheck = report.checks.find((check) => check.name === 'pricing_inter
 if (pricingCheck?.monthlyState?.proPrice !== '$29' || !pricingCheck?.monthlyState?.proDue?.includes('does not renew automatically')) {
   throw new Error('Monthly pricing interaction failed')
 }
-if (!pricingCheck?.checkoutState?.modalVisible || !/not configured/i.test(pricingCheck.checkoutState.modalText || '')) {
+if (liveCheckoutMode) {
+  if (!pricingCheck?.checkoutState?.checkoutStarted) {
+    await writeFile(new URL('browser-smoke-report.json', outDir), JSON.stringify(report, null, 2) + '\n')
+    throw new Error('Live Polar checkout start was not verified')
+  }
+} else if (!pricingCheck?.checkoutState?.modalVisible || !/not configured/i.test(pricingCheck.checkoutState.modalText || '')) {
+  await writeFile(new URL('browser-smoke-report.json', outDir), JSON.stringify(report, null, 2) + '\n')
   throw new Error('Checkout blocker modal was not verified')
 }
 const plannerCheck = report.checks.find((check) => check.name === 'planner_gate')
@@ -203,4 +226,4 @@ if (!plannerCheck?.status?.includes('Full export is gated') || !plannerCheck?.ha
 }
 
 await writeFile(new URL('browser-smoke-report.json', outDir), JSON.stringify(report, null, 2) + '\n')
-console.log('Browser smoke verified desktop/mobile layout, pricing toggle, checkout blocker modal, scanner planner paid gate, and wrote reports/browser-smoke/browser-smoke-report.json')
+console.log('Browser smoke verified desktop/mobile layout, pricing toggle, checkout start/blocker state, scanner planner paid gate, and wrote reports/browser-smoke/browser-smoke-report.json')
