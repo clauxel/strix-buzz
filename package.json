@@ -9,7 +9,10 @@
     "test": "npm run build",
     "serve": "node scripts/local-server.mjs",
     "browser:smoke": "node scripts/browser-smoke.mjs",
-    "report": "node scripts/generate-build-report.mjs",
+    "polar:create": "node scripts/create-polar-products.mjs",
+    "secrets:configure": "node scripts/configure-worker-secrets.mjs",
+    "cloudflare:configure": "node scripts/configure-cloudflare-launch.mjs",
+    "cloudflare:status": "node scripts/configure-cloudflare-launch.mjs --status-only",
     "dev": "npx wrangler dev --local --port 8798",
     "cloudflare:deploy": "npm run build && npx wrangler deploy --keep-vars"
   },
