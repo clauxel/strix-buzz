@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy | Strix Buzz</title>
+  <meta name="description" content="Privacy notes for Strix Buzz planning previews, analytics events, checkout redirects, and support contact.">
+  <link rel="canonical" href="https://strix.buzz/privacy/">
+  <meta property="og:title" content="Privacy | Strix Buzz">
+  <meta property="og:description" content="Privacy notes for Strix Buzz planning previews, analytics events, checkout redirects, and support contact.">
+  <meta property="og:url" content="https://strix.buzz/privacy/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://strix.buzz/assets/strix-cli-screenshot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy | Strix Buzz">
+  <meta name="twitter:description" content="Privacy notes for Strix Buzz planning previews, analytics events, checkout redirects, and support contact.">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Strix Buzz","applicationCategory":"SecurityApplication","operatingSystem":"Web","url":"https://strix.buzz/","description":"Independent hosted planner for Strix-ready AI penetration testing workflows.","offers":[{"@type":"Offer","name":"Starter","priceCurrency":"USD","price":54,"url":"https://strix.buzz/checkout/?plan=starter&billing=annual","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"Pro","priceCurrency":"USD","price":174,"url":"https://strix.buzz/checkout/?plan=pro&billing=annual","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"Enterprise","priceCurrency":"USD","price":354,"url":"https://strix.buzz/checkout/?plan=enterprise&billing=annual","availability":"https://schema.org/PreOrder"}]}</script>
+</head>
+<body class="subpage">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Strix Buzz home">
+      <span class="brand-mark" aria-hidden="true">SB</span>
+      <span>Strix Buzz</span>
+    </a>
+    <nav aria-label="Primary"><a href="/">Home</a><a href="/scanner-planner/">Planner</a><a href="/ci-cd-security-scan/">CI/CD</a><a href="/pentest-report/">Report</a><a href="/docs/">Docs</a><a href="/pricing/">Pricing</a></nav>
+  </header>
+  <main><section class="page-hero compact">
+      <p class="eyebrow">Privacy</p>
+      <h1>Privacy notes for scan-planning previews.</h1>
+      <p class="lead">Privacy notes for Strix Buzz planning previews, analytics events, checkout redirects, and support contact.</p>
+    </section>
+    <section class="band text-stack"><article><h2>Planner input</h2><p>The preview form sends only the planning fields shown on the page. Do not paste secrets, credentials, private code, or exploit payloads into the preview.</p></article><article><h2>Analytics</h2><p>The Worker can store aggregate page events, CTA clicks, pricing toggles, checkout starts, and paid-gate hits in Cloudflare D1 when configured.</p></article><article><h2>Checkout</h2><p>Checkout redirects to Polar only after the product-domain API is configured. Payment details are handled by the payment provider, not by this static page.</p></article></section></main>
+  <footer class="site-footer">
+    <div>
+      <strong>Strix Buzz</strong>
+      <p>Independent, unofficial planning companion for teams evaluating Strix. It does not run scans and is not affiliated with Strix.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/pricing/">Pricing</a>
+      <a href="/source-notes/">Source notes</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="/changelog/">Changelog</a>
+    </div>
+  </footer>
+  <div class="modal" id="checkout-modal" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close checkout status">x</button>
+      <h2 id="checkout-title">Checkout status</h2>
+      <p data-modal-status>Preparing checkout.</p>
+    </div>
+  </div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

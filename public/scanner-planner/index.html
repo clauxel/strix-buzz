@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI pentest scanner planner | Strix Buzz</title>
+  <meta name="description" content="Preview target scope, scan mode, risk posture, and paid export gate for Strix-ready AI penetration testing.">
+  <link rel="canonical" href="https://strix.buzz/scanner-planner/">
+  <meta property="og:title" content="AI pentest scanner planner | Strix Buzz">
+  <meta property="og:description" content="Preview target scope, scan mode, risk posture, and paid export gate for Strix-ready AI penetration testing.">
+  <meta property="og:url" content="https://strix.buzz/scanner-planner/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://strix.buzz/assets/strix-cli-screenshot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI pentest scanner planner | Strix Buzz">
+  <meta name="twitter:description" content="Preview target scope, scan mode, risk posture, and paid export gate for Strix-ready AI penetration testing.">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Strix Buzz","applicationCategory":"SecurityApplication","operatingSystem":"Web","url":"https://strix.buzz/","description":"Independent hosted planner for Strix-ready AI penetration testing workflows.","offers":[{"@type":"Offer","name":"Starter","priceCurrency":"USD","price":54,"url":"https://strix.buzz/checkout/?plan=starter&billing=annual","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"Pro","priceCurrency":"USD","price":174,"url":"https://strix.buzz/checkout/?plan=pro&billing=annual","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"Enterprise","priceCurrency":"USD","price":354,"url":"https://strix.buzz/checkout/?plan=enterprise&billing=annual","availability":"https://schema.org/PreOrder"}]}</script>
+</head>
+<body class="subpage">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Strix Buzz home">
+      <span class="brand-mark" aria-hidden="true">SB</span>
+      <span>Strix Buzz</span>
+    </a>
+    <nav aria-label="Primary"><a href="/">Home</a><a href="/scanner-planner/" aria-current="page">Planner</a><a href="/ci-cd-security-scan/">CI/CD</a><a href="/pentest-report/">Report</a><a href="/docs/">Docs</a><a href="/pricing/">Pricing</a></nav>
+  </header>
+  <main><section class="page-hero">
+      <p class="eyebrow">Tool preview</p>
+      <h1>Preview the scope, scan mode, and evidence pack before the AI pentest starts.</h1>
+      <p class="lead">A product-led planning page for owned targets, authenticated flows, CI budgets, and finding evidence fields.</p>
+      <div class="actions"><a class="button primary" href="/pricing/">Choose a package</a><a class="button secondary" href="/docs/">Read setup notes</a></div>
+    </section>
+    <section class="band">
+      <div class="content-grid"><article class="feature-card"><h2>Inputs</h2><p>Repos, web targets, important endpoints, expected CI volume, auth needs, autofix review, and compliance evidence.</p></article><article class="feature-card"><h2>Output</h2><p>A sample readiness score, recommended package, scan posture, first steps, and the paid export gate.</p></article><article class="feature-card"><h2>Limits</h2><p>No target is scanned from this page. You bring the authorized environment and run Strix separately after planning.</p></article></div>
+      <form class="planner-card" data-planner-form>
+    <div>
+      <label for="repoCount">Repos or targets</label>
+      <input id="repoCount" name="repoCount" type="number" min="1" max="50" value="3">
+    </div>
+    <div>
+      <label for="endpoints">Important endpoints</label>
+      <input id="endpoints" name="endpoints" type="number" min="1" max="300" value="24">
+    </div>
+    <div>
+      <label for="ciRuns">Expected CI runs per day</label>
+      <input id="ciRuns" name="ciRuns" type="number" min="0" max="200" value="8">
+    </div>
+    <fieldset>
+      <legend>Workflow needs</legend>
+      <label><input type="checkbox" name="authenticated" value="yes" checked> Authenticated grey-box testing</label>
+      <label><input type="checkbox" name="autofix" value="yes"> Autofix review checklist</label>
+      <label><input type="checkbox" name="compliance" value="yes"> Compliance evidence map</label>
+    </fieldset>
+    <button class="button primary" type="submit">Preview gated plan</button>
+    <p class="form-note" data-planner-status>Preview runs locally. Full export starts after package selection.</p>
+    <pre data-planner-output aria-live="polite">Submit the form to preview a Strix-ready scan posture.</pre>
+  </form>
+    </section>
+    <section class="band note">
+      <h2>Method boundary</h2>
+      <p>This page helps plan authorized testing. It does not run Strix, attack targets, or verify vulnerabilities. Full workflow generation is gated by the pricing page.</p>
+    </section></main>
+  <footer class="site-footer">
+    <div>
+      <strong>Strix Buzz</strong>
+      <p>Independent, unofficial planning companion for teams evaluating Strix. It does not run scans and is not affiliated with Strix.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/pricing/">Pricing</a>
+      <a href="/source-notes/">Source notes</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="/changelog/">Changelog</a>
+    </div>
+  </footer>
+  <div class="modal" id="checkout-modal" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close checkout status">x</button>
+      <h2 id="checkout-title">Checkout status</h2>
+      <p data-modal-status>Preparing checkout.</p>
+    </div>
+  </div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

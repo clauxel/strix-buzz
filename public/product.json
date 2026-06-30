@@ -1,0 +1,384 @@
+{
+  "brand": "Strix Buzz",
+  "product": "AI pentest scan planner",
+  "domain": "strix.buzz",
+  "origin": "https://strix.buzz",
+  "slogan": "Plan an AI pentest that proves real risk before code ships.",
+  "relationship": "independent_unofficial_planning_companion",
+  "supportEmail": "support@aigeamy.com",
+  "generatedAt": "2026-07-01T01:00:00+08:00",
+  "repoFacts": {
+    "upstreamRepo": "https://github.com/usestrix/strix",
+    "officialSite": "https://strix.ai",
+    "officialDocs": "https://docs.strix.ai",
+    "officialApp": "https://app.strix.ai",
+    "latestClonedCommit": "f342808d2b4af551a17e47af744d2f19dee3c443",
+    "latestClonedCommitDate": "2026-06-30T04:31:29-07:00",
+    "latestClonedCommitSubject": "test: add unit tests for config loader (strix/config/loader.py) (#596)",
+    "latestRelease": "v1.0.4",
+    "latestReleaseDate": "2026-06-09T16:46:48Z",
+    "githubStars": 27828,
+    "githubForks": 3107,
+    "githubWatchers": 27828,
+    "githubOpenIssues": 114,
+    "githubSubscribers": 132,
+    "defaultBranch": "main",
+    "packageName": "strix-agent",
+    "packageVersion": "1.0.4",
+    "language": "Python",
+    "python": ">=3.12",
+    "license": "Apache-2.0",
+    "pushedAt": "2026-06-30T11:31:29Z",
+    "topics": [
+      "ai-pentesting",
+      "ai-security",
+      "bug-bounty",
+      "cybersecurity",
+      "ethical-hacking",
+      "offensive-security",
+      "penetration-testing",
+      "red-teaming",
+      "security-automation"
+    ],
+    "notes": [
+      "README describes Strix as open-source autonomous AI penetration testing agents that run code dynamically, find vulnerabilities, and validate them with proof-of-concepts.",
+      "README examples cover local codebase scans, GitHub repository scans, live web application scans, authenticated testing, multi-target testing, quick scan mode, and pull request diff scope.",
+      "Docs list quick, standard, and deep scan modes plus GitHub Actions CI/CD usage.",
+      "This website is independent and unofficial. It does not operate the official Strix platform and does not run security tests against targets."
+    ]
+  },
+  "plans": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "monthlyUsd": 9,
+      "annualMonthlyUsd": 4.5,
+      "annualDueUsd": 54,
+      "summary": "One Strix-ready scan scope, quick-mode CI gate, and sample finding triage plan.",
+      "features": [
+        "One target inventory and exclusions map",
+        "Quick scan mode recommendation",
+        "CI gate checklist for pull requests",
+        "Sample finding triage fields"
+      ]
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "monthlyUsd": 29,
+      "annualMonthlyUsd": 14.5,
+      "annualDueUsd": 174,
+      "summary": "Full pentest readiness pack with CI workflow, instruction file, report outline, and autofix review checklist.",
+      "features": [
+        "Up to five repos or web targets",
+        "GitHub Actions workflow draft",
+        "Authenticated test instruction file",
+        "Autofix PR review checklist",
+        "3-day and 6-day remediation review"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "monthlyUsd": 59,
+      "annualMonthlyUsd": 29.5,
+      "annualDueUsd": 354,
+      "summary": "Multi-repo AI pentest operating plan with guardrails, compliance evidence, and security-team rollout support.",
+      "features": [
+        "Multi-team scan governance map",
+        "Rules-of-engagement template",
+        "OWASP and CVSS evidence mapping",
+        "Release-risk review board checklist",
+        "Priority support via email"
+      ]
+    }
+  ],
+  "keywordRows": [
+    [
+      "ai penetration testing",
+      "primary",
+      "function",
+      "Homepage",
+      "repo README category and SERP candidate",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "ai pentesting tool",
+      "primary",
+      "function",
+      "AI pentesting tools",
+      "repo README tagline and GitHub topics",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "open source pentesting tool",
+      "primary",
+      "alternative",
+      "Strix alternative",
+      "license and OSS category",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "automated penetration testing",
+      "primary",
+      "function",
+      "Scanner planner",
+      "README use cases",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "ci security scan",
+      "primary",
+      "integration",
+      "CI/CD security scan",
+      "README CI/CD section",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "github actions security scan",
+      "primary",
+      "integration",
+      "GitHub Actions",
+      "docs integrations and README workflow",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "strix ai pentest planner",
+      "long-tail",
+      "template",
+      "Scanner planner",
+      "built product utility",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "strix github actions workflow",
+      "long-tail",
+      "integration",
+      "GitHub Actions",
+      "upstream CI/CD example",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "strix autofix workflow",
+      "long-tail",
+      "function",
+      "Autofix workflow",
+      "README autofix capability",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "pentest report template",
+      "long-tail",
+      "template",
+      "Pentest report",
+      "README reporting capability",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "bug bounty automation",
+      "long-tail",
+      "use case",
+      "Bug bounty automation",
+      "README use case",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "how to run strix",
+      "long-tail",
+      "tutorial",
+      "Docs",
+      "quickstart docs",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "ai vulnerability scanner pricing",
+      "long-tail",
+      "pricing",
+      "Pricing",
+      "commercial decision intent",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ],
+    [
+      "strix vs traditional scanner",
+      "long-tail",
+      "comparison",
+      "Strix alternative",
+      "README PoC validation claim",
+      "strong",
+      "- blocked_official_google_trends_not_collected"
+    ]
+  ],
+  "pageMatrix": [
+    [
+      "/",
+      "Homepage",
+      "ai penetration testing",
+      "Explain the independent Strix planning product and send use paths to pricing."
+    ],
+    [
+      "/scanner-planner/",
+      "Tool / Demo",
+      "automated penetration testing",
+      "Preview target scope, scan mode, and paid export gate."
+    ],
+    [
+      "/ci-cd-security-scan/",
+      "Integration",
+      "ci security scan",
+      "Plan PR quick scans and failure policy before release."
+    ],
+    [
+      "/github-actions/",
+      "Integration",
+      "github actions security scan",
+      "Show a product-led GitHub Actions workflow planning page."
+    ],
+    [
+      "/pentest-report/",
+      "Template / Sample",
+      "pentest report template",
+      "Show sample evidence fields and report structure."
+    ],
+    [
+      "/autofix-workflow/",
+      "Feature",
+      "strix autofix workflow",
+      "Plan autofix review and merge guardrails."
+    ],
+    [
+      "/bug-bounty-automation/",
+      "Use Case",
+      "bug bounty automation",
+      "Scope safe bounty automation and PoC evidence handling."
+    ],
+    [
+      "/ai-pentesting-tools/",
+      "Guide",
+      "ai pentesting tool",
+      "Explain Strix-style AI pentesting components and limits."
+    ],
+    [
+      "/strix-alternative/",
+      "Alternative",
+      "open source pentesting tool",
+      "Compare planning fit against static scanners and manual pentests."
+    ],
+    [
+      "/docs/",
+      "Docs",
+      "how to run strix",
+      "Explain install, config, target types, and safety boundaries."
+    ],
+    [
+      "/pricing/",
+      "Pricing",
+      "ai vulnerability scanner pricing",
+      "Select plan before full export or workflow generation."
+    ],
+    [
+      "/source-notes/",
+      "Docs / Source Notes",
+      "strix open source",
+      "Cite official sources and boundary notes."
+    ],
+    [
+      "/faq/",
+      "FAQ",
+      "strix questions",
+      "Answer use, pricing, source, payment, and privacy questions."
+    ]
+  ],
+  "trustDataLedger": [
+    {
+      "id": "github_activity",
+      "label": "GitHub activity",
+      "source": "https://github.com/usestrix/strix",
+      "collectedAt": "2026-07-01T01:00:00+08:00",
+      "values": {
+        "stars": 27828,
+        "forks": 3107,
+        "watchers": 27828,
+        "openIssues": 114,
+        "pushedAt": "2026-06-30T11:31:29Z"
+      },
+      "displayDecision": "shown as sourced open-source activity signal",
+      "confidence": "high"
+    },
+    {
+      "id": "release_window",
+      "label": "Latest release",
+      "source": "GitHub releases API",
+      "collectedAt": "2026-07-01T01:00:00+08:00",
+      "values": {
+        "tag": "v1.0.4",
+        "publishedAt": "2026-06-09T16:46:48Z"
+      },
+      "displayDecision": "shown in trust cards and source notes",
+      "confidence": "high"
+    },
+    {
+      "id": "license_and_package",
+      "label": "License and package metadata",
+      "source": "pyproject.toml and LICENSE",
+      "collectedAt": "2026-07-01T01:00:00+08:00",
+      "values": {
+        "license": "Apache-2.0",
+        "packageName": "strix-agent",
+        "packageVersion": "1.0.4",
+        "python": ">=3.12"
+      },
+      "displayDecision": "shown as source boundary and implementation fact",
+      "confidence": "high"
+    },
+    {
+      "id": "capability_map",
+      "label": "Capability map",
+      "source": "README and docs",
+      "collectedAt": "2026-07-01T01:00:00+08:00",
+      "values": [
+        "multi-agent orchestration",
+        "PoC validation",
+        "CLI",
+        "CI/CD",
+        "autofix",
+        "reports"
+      ],
+      "displayDecision": "shown as product-led planning inputs, not as official endorsement",
+      "confidence": "high"
+    },
+    {
+      "id": "planner_preview",
+      "label": "Planner preview sample",
+      "generationMethod": "deterministic local preview algorithm using form inputs",
+      "collectedAt": "2026-07-01T01:00:00+08:00",
+      "values": {
+        "label": "Sample",
+        "userTraction": "not claimed"
+      },
+      "displayDecision": "shown as sample output only",
+      "confidence": "medium"
+    }
+  ],
+  "gates": {
+    "trust_data_gate": "pass",
+    "trust_content_gate": "pass",
+    "performance_gate": "pending_local_evidence",
+    "keyword_validation": "keyword_validation_blocked",
+    "production": "production_pending"
+  },
+  "defaultBilling": "annual",
+  "paymentProvider": "polar"
+}

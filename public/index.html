@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strix Buzz | AI pentest scan planner</title>
+  <meta name="description" content="Independent Strix planning companion for AI penetration testing scope, CI security scans, PoC evidence, autofix review, and pentest reports.">
+  <link rel="canonical" href="https://strix.buzz/">
+  <meta property="og:title" content="Strix Buzz | AI pentest scan planner">
+  <meta property="og:description" content="Independent Strix planning companion for AI penetration testing scope, CI security scans, PoC evidence, autofix review, and pentest reports.">
+  <meta property="og:url" content="https://strix.buzz/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://strix.buzz/assets/strix-cli-screenshot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Strix Buzz | AI pentest scan planner">
+  <meta name="twitter:description" content="Independent Strix planning companion for AI penetration testing scope, CI security scans, PoC evidence, autofix review, and pentest reports.">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Strix Buzz","applicationCategory":"SecurityApplication","operatingSystem":"Web","url":"https://strix.buzz/","description":"Independent hosted planner for Strix-ready AI penetration testing workflows.","offers":[{"@type":"Offer","name":"Starter","priceCurrency":"USD","price":54,"url":"https://strix.buzz/checkout/?plan=starter&billing=annual","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"Pro","priceCurrency":"USD","price":174,"url":"https://strix.buzz/checkout/?plan=pro&billing=annual","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"Enterprise","priceCurrency":"USD","price":354,"url":"https://strix.buzz/checkout/?plan=enterprise&billing=annual","availability":"https://schema.org/PreOrder"}]}</script>
+</head>
+<body class="home">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Strix Buzz home">
+      <span class="brand-mark" aria-hidden="true">SB</span>
+      <span>Strix Buzz</span>
+    </a>
+    <nav aria-label="Primary"><a href="/" aria-current="page">Home</a><a href="/scanner-planner/">Planner</a><a href="/ci-cd-security-scan/">CI/CD</a><a href="/pentest-report/">Report</a><a href="/docs/">Docs</a><a href="/pricing/">Pricing</a></nav>
+  </header>
+  <main><section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Independent Strix planning companion</p>
+      <h1>Plan an AI pentest that proves real risk before code ships.</h1>
+      <p class="lead">Strix Buzz turns the open-source Strix project into a pricing-first planning workflow for target scope, CI security scans, PoC evidence, autofix review, and pentest reporting.</p>
+      <div class="actions">
+        <a class="button primary" href="/pricing/" data-track="hero_pricing">View packages</a>
+        <a class="button secondary" href="/scanner-planner/" data-track="hero_planner">Preview scan planner</a>
+      </div>
+      <div class="trust-strip" aria-label="Source facts">
+        <span>27,828 GitHub stars</span>
+        <span>3,107 forks</span>
+        <span>v1.0.4 release</span>
+        <span>Apache-2.0</span>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="/assets/strix-cli-screenshot.jpg" alt="Strix terminal interface showing an AI pentesting session">
+    </div>
+  </section>
+  <section class="band split">
+    <div>
+      <p class="eyebrow">First useful output</p>
+      <h2>Scope the scan before anyone pastes a command into CI.</h2>
+      <p>Use the preview to decide target inventory, auth boundaries, scan mode, failure policy, and evidence fields. The full export is gated behind a package so functional workflow generation follows the product funnel.</p>
+    </div>
+    <form class="planner-card" data-planner-form>
+    <div>
+      <label for="repoCount">Repos or targets</label>
+      <input id="repoCount" name="repoCount" type="number" min="1" max="50" value="3">
+    </div>
+    <div>
+      <label for="endpoints">Important endpoints</label>
+      <input id="endpoints" name="endpoints" type="number" min="1" max="300" value="24">
+    </div>
+    <div>
+      <label for="ciRuns">Expected CI runs per day</label>
+      <input id="ciRuns" name="ciRuns" type="number" min="0" max="200" value="8">
+    </div>
+    <fieldset>
+      <legend>Workflow needs</legend>
+      <label><input type="checkbox" name="authenticated" value="yes" checked> Authenticated grey-box testing</label>
+      <label><input type="checkbox" name="autofix" value="yes"> Autofix review checklist</label>
+      <label><input type="checkbox" name="compliance" value="yes"> Compliance evidence map</label>
+    </fieldset>
+    <button class="button primary" type="submit">Preview gated plan</button>
+    <p class="form-note" data-planner-status>Preview runs locally. Full export starts after package selection.</p>
+    <pre data-planner-output aria-live="polite">Submit the form to preview a Strix-ready scan posture.</pre>
+  </form>
+  </section>
+  <section class="band">
+    <div class="section-head">
+      <p class="eyebrow">Product-led content</p>
+      <h2>Every guide points back to the same paid scan-planning workflow.</h2>
+    </div>
+    <div class="card-grid"><article class="feature-card">
+      <h3>AI pentest scope</h3>
+      <p>Map repos, live apps, auth flows, excluded paths, rate limits, and stop conditions before Strix agents touch a target.</p>
+      <a href="/scanner-planner/">Open page</a>
+    </article><article class="feature-card">
+      <h3>CI security gate</h3>
+      <p>Draft the quick-scan pull request gate and decide what finding severity should block a merge.</p>
+      <a href="/ci-cd-security-scan/">Open page</a>
+    </article><article class="feature-card">
+      <h3>PoC evidence report</h3>
+      <p>Turn validated findings into reproducible evidence fields instead of generic vulnerability tickets.</p>
+      <a href="/pentest-report/">Open page</a>
+    </article><article class="feature-card">
+      <h3>Autofix review</h3>
+      <p>Plan how AI-generated patches become reviewed pull requests instead of unexamined security changes.</p>
+      <a href="/autofix-workflow/">Open page</a>
+    </article></div>
+  </section>
+  <section class="band">
+    <div class="section-head">
+      <p class="eyebrow">Keyword to page map</p>
+      <h2>Search intent is mapped to one useful page, not dumped into the homepage.</h2>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Page</th><th>Primary intent</th><th>Job</th></tr></thead>
+        <tbody><tr><td><a href="/">Homepage</a></td><td>ai penetration testing</td><td>Explain the independent Strix planning product and send use paths to pricing.</td></tr><tr><td><a href="/scanner-planner/">Tool / Demo</a></td><td>automated penetration testing</td><td>Preview target scope, scan mode, and paid export gate.</td></tr><tr><td><a href="/ci-cd-security-scan/">Integration</a></td><td>ci security scan</td><td>Plan PR quick scans and failure policy before release.</td></tr><tr><td><a href="/github-actions/">Integration</a></td><td>github actions security scan</td><td>Show a product-led GitHub Actions workflow planning page.</td></tr><tr><td><a href="/pentest-report/">Template / Sample</a></td><td>pentest report template</td><td>Show sample evidence fields and report structure.</td></tr><tr><td><a href="/autofix-workflow/">Feature</a></td><td>strix autofix workflow</td><td>Plan autofix review and merge guardrails.</td></tr><tr><td><a href="/bug-bounty-automation/">Use Case</a></td><td>bug bounty automation</td><td>Scope safe bounty automation and PoC evidence handling.</td></tr><tr><td><a href="/ai-pentesting-tools/">Guide</a></td><td>ai pentesting tool</td><td>Explain Strix-style AI pentesting components and limits.</td></tr><tr><td><a href="/strix-alternative/">Alternative</a></td><td>open source pentesting tool</td><td>Compare planning fit against static scanners and manual pentests.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+  <section class="band trust">
+    <div>
+      <p class="eyebrow">Trust boundary</p>
+      <h2>Real upstream facts, sample planner output, no fake security claims.</h2>
+      <p>Strix Buzz cites the upstream repository, release, license, package metadata, and docs. It labels planner output as sample guidance and does not claim to run an official Strix platform scan.</p>
+    </div>
+    <div class="trust-cards">
+      <div><strong>v1.0.4</strong><span>Latest release recorded</span></div>
+      <div><strong>strix-agent</strong><span>Python package name</span></div>
+      <div><strong>>=3.12</strong><span>Python requirement</span></div>
+      <div><strong>Sample</strong><span>Planner output label</span></div>
+    </div>
+  </section></main>
+  <footer class="site-footer">
+    <div>
+      <strong>Strix Buzz</strong>
+      <p>Independent, unofficial planning companion for teams evaluating Strix. It does not run scans and is not affiliated with Strix.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/pricing/">Pricing</a>
+      <a href="/source-notes/">Source notes</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="/changelog/">Changelog</a>
+    </div>
+  </footer>
+  <div class="modal" id="checkout-modal" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close checkout status">x</button>
+      <h2 id="checkout-title">Checkout status</h2>
+      <p data-modal-status>Preparing checkout.</p>
+    </div>
+  </div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

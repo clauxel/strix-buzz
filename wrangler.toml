@@ -1,0 +1,28 @@
+name = "strix-buzz"
+main = "worker/index.js"
+compatibility_date = "2026-06-15"
+workers_dev = true
+routes = [
+  { pattern = "strix.buzz/*", zone_name = "strix.buzz" },
+  { pattern = "www.strix.buzz/*", zone_name = "strix.buzz" }
+]
+
+[vars]
+APP_ORIGIN = "https://strix.buzz"
+CANONICAL_HOST = "strix.buzz"
+PAYMENT_PROVIDER = "polar"
+SUPPORT_EMAIL = "support@aigeamy.com"
+
+[assets]
+directory = "./public"
+binding = "SITE_ASSETS"
+not_found_handling = "none"
+run_worker_first = [
+  "/*"
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "strix-buzz-analytics"
+database_id = "pending-cloudflare-d1-id"
+migrations_dir = "migrations"

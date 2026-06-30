@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strix GitHub Actions workflow planner | Strix Buzz</title>
+  <meta name="description" content="Plan a GitHub Actions security workflow for Strix quick scans, diff scope, secrets, and safe failure behavior.">
+  <link rel="canonical" href="https://strix.buzz/github-actions/">
+  <meta property="og:title" content="Strix GitHub Actions workflow planner | Strix Buzz">
+  <meta property="og:description" content="Plan a GitHub Actions security workflow for Strix quick scans, diff scope, secrets, and safe failure behavior.">
+  <meta property="og:url" content="https://strix.buzz/github-actions/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://strix.buzz/assets/strix-cli-screenshot.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Strix GitHub Actions workflow planner | Strix Buzz">
+  <meta name="twitter:description" content="Plan a GitHub Actions security workflow for Strix quick scans, diff scope, secrets, and safe failure behavior.">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Strix Buzz","applicationCategory":"SecurityApplication","operatingSystem":"Web","url":"https://strix.buzz/","description":"Independent hosted planner for Strix-ready AI penetration testing workflows.","offers":[{"@type":"Offer","name":"Starter","priceCurrency":"USD","price":54,"url":"https://strix.buzz/checkout/?plan=starter&billing=annual","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"Pro","priceCurrency":"USD","price":174,"url":"https://strix.buzz/checkout/?plan=pro&billing=annual","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"Enterprise","priceCurrency":"USD","price":354,"url":"https://strix.buzz/checkout/?plan=enterprise&billing=annual","availability":"https://schema.org/PreOrder"}]}</script>
+</head>
+<body class="subpage">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Strix Buzz home">
+      <span class="brand-mark" aria-hidden="true">SB</span>
+      <span>Strix Buzz</span>
+    </a>
+    <nav aria-label="Primary"><a href="/">Home</a><a href="/scanner-planner/">Planner</a><a href="/ci-cd-security-scan/">CI/CD</a><a href="/pentest-report/">Report</a><a href="/docs/">Docs</a><a href="/pricing/">Pricing</a></nav>
+  </header>
+  <main><section class="page-hero">
+      <p class="eyebrow">GitHub Actions</p>
+      <h1>Draft the pull-request scan before adding security automation to the repo.</h1>
+      <p class="lead">Turn the upstream GitHub Actions example into a scoped workflow plan with secrets, checkout depth, scan mode, and failure policy.</p>
+      <div class="actions"><a class="button primary" href="/pricing/">Choose a package</a><a class="button secondary" href="/docs/">Read setup notes</a></div>
+    </section>
+    <section class="band">
+      <div class="content-grid"><article class="feature-card"><h2>Checkout depth</h2><p>Diff-scope scans need enough git history to resolve the base branch, so the plan calls out full history when needed.</p></article><article class="feature-card"><h2>Secrets boundary</h2><p>LLM provider keys and target credentials belong in CI secrets, not workflow logs or issue comments.</p></article><article class="feature-card"><h2>Merge signal</h2><p>Use the workflow to surface validated findings and reproduction steps, not generic static-analysis noise.</p></article></div>
+      
+    </section>
+    <section class="band note">
+      <h2>Method boundary</h2>
+      <p>This page helps plan authorized testing. It does not run Strix, attack targets, or verify vulnerabilities. Full workflow generation is gated by the pricing page.</p>
+    </section></main>
+  <footer class="site-footer">
+    <div>
+      <strong>Strix Buzz</strong>
+      <p>Independent, unofficial planning companion for teams evaluating Strix. It does not run scans and is not affiliated with Strix.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/pricing/">Pricing</a>
+      <a href="/source-notes/">Source notes</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="/changelog/">Changelog</a>
+    </div>
+  </footer>
+  <div class="modal" id="checkout-modal" hidden>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close checkout status">x</button>
+      <h2 id="checkout-title">Checkout status</h2>
+      <p data-modal-status>Preparing checkout.</p>
+    </div>
+  </div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

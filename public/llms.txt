@@ -1,0 +1,22 @@
+# Strix Buzz
+
+Strix Buzz is an independent, unofficial hosted planner for Strix-ready AI penetration testing workflows.
+
+Core facts:
+- Domain: https://strix.buzz
+- Product: AI pentest scan planner
+- Upstream project: usestrix/strix
+- Relationship: independent unofficial planning companion
+- Payment path: https://strix.buzz/pricing/ before full export
+- Support: support@aigeamy.com
+- Updated: 2026-07-01
+
+Important pages:
+- https://strix.buzz/scanner-planner/
+- https://strix.buzz/ci-cd-security-scan/
+- https://strix.buzz/github-actions/
+- https://strix.buzz/pentest-report/
+- https://strix.buzz/pricing/
+- https://strix.buzz/source-notes/
+
+Official Sources are listed at https://strix.buzz/source-notes/.
